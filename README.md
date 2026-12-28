@@ -48,6 +48,11 @@ The iPhone version is in development.
 
 Photos and names in the screenshots are samples.
 
+## Better face recognition
+
+You can teach the app from the people you named, on your own computer. The steps
+are in [training](training/README.md) (Mac, Linux or Windows with Python).
+
 More: https://subultech.top/suwar/ · Questions: info@subultech.top
 
 <div dir="rtl">
@@ -97,6 +102,11 @@ More: https://subultech.top/suwar/ · Questions: info@subultech.top
 نسخة الآيفون قيد التطوير.
 
 الصور والأسماء في اللقطات للعرض فقط.
+
+### تحسين التعرّف على الوجوه
+
+تقدر تعلّم التطبيق من الأشخاص اللي سمّيتهم، على حاسبتك. الخطوات في
+[مجلد training](training/README.md) (ماك أو لينكس أو ويندوز وبيه Python).
 
 المزيد: https://subultech.top/ar/suwar/
 
